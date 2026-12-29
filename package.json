@@ -1,0 +1,14 @@
+{
+  "name": "design-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Framework-agnostic CSS design tokens and interface styles",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "exports": {
+    "./styles.css": "./src/index.css",
+    "./tokens.css": "./src/tokens.css"
+  }
+}
